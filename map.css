@@ -1,0 +1,75 @@
+html,
+body {
+  margin: 0;
+  padding: 5;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+}
+
+#map {
+  width: 100%; /* Adjust width to your desired size */
+  height: 100%; /* Adjust height to your desired size */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow for effect */
+  border-radius: 8px; /* Optional: rounded corners */
+}
+
+#map svg {
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+circle{
+    --color-departures: steelblue;
+    --color-arrivals: darkorange;
+    --color: color-mix(
+        in oklch,
+        var(--color-departures) calc(100% * var(--departure-ratio)),
+        var(--color-arrivals)
+    );
+    fill: var(--color);   
+}
+
+.legend {
+  display: flex;           /* arrange items in a row */
+  justify-content: center; /* center horizontally */ 
+  margin-top: 40px;        /* spacing from map */
+  width: 100%;          /* full width */
+  gap: 5px;               /* space between legend items */
+}
+
+.legend div {
+  --color-departures: steelblue;
+  --color-arrivals: darkorange;
+  --color: color-mix(
+      in oklch,
+      var(--color-departures) calc(100% * var(--departure-ratio)),
+      var(--color-arrivals)
+  );
+  background-color: var(--color);
+  color: white;
+  padding: 0.5em 1em;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex: 1;
+  height: 20px;
+  font-size: 1.2rem;
+  font-style: bold;
+}
+
+.legend .box {
+  display: inline-block;
+  margin-right: 0.5em;
+  vertical-align: middle;
+}
+
+
+
+

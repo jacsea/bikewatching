@@ -1,0 +1,47 @@
+body {
+  font: 100%/1.5 system-ui, sans-serif;
+  display: flex;
+  flex-flow: column;
+  max-width: 80em;
+  min-height: 100vh;
+  box-sizing: border-box;
+  margin: auto;
+  padding: 1em;
+}
+
+/* Header styling */
+header {
+  padding: 1em;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column; /* Stack h1 and label vertically */
+  gap: 0.5em;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Time filter label */
+#time-filter {
+  display: flex;
+  flex-direction: column; /* Stack label text, slider, and time/any-time */
+  gap: 0.25em;
+  font-size: 0.9rem;
+}
+
+/* Slider input */
+#time-slider {
+  width: 100%; /* Fill container width */
+  max-width: 500px; /* Optional max width */
+}
+
+/* Selected time display */
+#selected-time {
+  display: block; /* Force on its own line */
+}
+
+/* Any time text */
+#any-time {
+  display: block; /* Force on its own line */
+  font-style: italic;
+  color: #666;
+}
+
